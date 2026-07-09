@@ -6,7 +6,7 @@ import sqlite3
 conn=sqlite3.connect('/etc/httpd/db/clients.db')
 curs=conn.cursor()
 
-print "Content-type:text/plain\n\n";
+print("Content-type:text/plain\n\n")
 
 form = cgi.FieldStorage()
 querystring = form.getvalue("querystring")
@@ -19,7 +19,7 @@ else:
 for row in curs.execute(select):
    if len(row) == 4:
       for item in row:
-        print item,'|'
-      print "#"
+        print(item, '|', end=' ')
+      print("#")
 
 conn.close()
