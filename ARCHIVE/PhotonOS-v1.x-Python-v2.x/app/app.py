@@ -52,5 +52,5 @@ for row in a:
       for item in splitrow:
          if item != None:
             print "<td>",item,"</td>"
-      print "</tr>\n"
-   print "</body></html>\n"
+      print("</tr>\n")
+   print("</body></html>\n")
