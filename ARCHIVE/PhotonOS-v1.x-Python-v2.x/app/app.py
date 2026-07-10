@@ -9,10 +9,10 @@ webservers = {
   '192.168.120.32':'web-03a'
  }
 
-print "Content-type:text/html\n\n";
-print "<head><title>Customer Database</title></head>\n"
-print "<body>\n"
-print "<h1>Customer Database Access</h1>\n"
+print("Content-type:text/html\n\n")
+print("<head><title>Customer Database</title></head>\n")
+print("<body>\n")
+print("<h1>Customer Database Access</h1>\n")
 
 remote = os.getenv("REMOTE_ADDR")
 form = cgi.FieldStorage()
@@ -23,7 +23,7 @@ if remote in webservers :
 else :
    accessName = remote
 
-print "Accessed via:",accessName,"\n<p>"
+print("Accessed via:", accessName, "\n<p>")
 
 if querystring != None:
    url = 'http://db-01a.corp.local/cgi-bin/data.py?querystring=' + querystring
