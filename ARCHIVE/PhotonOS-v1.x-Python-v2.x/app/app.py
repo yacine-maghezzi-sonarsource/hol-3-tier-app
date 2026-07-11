@@ -33,11 +33,11 @@ else:
 
 r = requests.get(url)
 
-print '<form action="/cgi-bin/app.py">'
-print ' Name Filter (blank for all records):'
-print ' <input type="text" name="querystring" value="'+querystring+'">'
-print ' <input type="submit" value="Apply">'
-print '</form>'
+print('<form action="/cgi-bin/app.py">')
+print(' Name Filter (blank for all records):')
+print(' <input type="text" name="querystring" value="'+querystring+'">')
+print(' <input type="submit" value="Apply">')
+print('</form>')
 
 print "\n<table border=1 bordercolor=black cellpadding=5 cellspacing=0>"
 
